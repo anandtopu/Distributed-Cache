@@ -1,6 +1,8 @@
-# Distributed Cache (WIP)
+# Distributed Cache in Go
 
-This repo contains a cache node that exposes **both REST and gRPC** APIs.
+> Work in progress.
+
+A cache node with **REST and gRPC** APIs. In cluster mode it uses consistent hashing, replication and request forwarding.
 
 ## Run
 
@@ -87,3 +89,9 @@ Request body:
 Proto: `api/proto/cache/v1/cache.proto`
 
 Service: `cache.v1.CacheService`
+
+## Related projects
+
+- [Redis Patterns](https://github.com/anandtopu/redis-practice): Spring Boot examples
+- [Distributed Rate Limiter](https://github.com/anandtopu/rate-limiter): FastAPI, Redis and Lua
+- [Distributed Job Scheduler](https://github.com/anandtopu/job-scheduler): FastAPI, Cassandra and Redis
